@@ -1,0 +1,14 @@
+[
+ {"kind":"cover","kicker":"56 AND IN THE BEST SHAPE OF HIS LIFE","title":"No secret. Just *tiny choices* for decades","img":[13,168],"size":76},
+ {"kind":"duo","head":"Move every day","items":[
+   {"n":"1","head":"Walk 20+ miles a week","sub":"Even on lifting days. Humans are built to cover distance.","img":156},
+   {"n":"2","head":"Carry heavy things","sub":"Groceries in one trip. Grip strength fades if you don't use it.","img":91}]},
+ {"kind":"duo","head":"Eat like an adult","items":[
+   {"n":"3","head":"Protein at every meal","sub":"Muscle is the retirement plan nobody talks about.","img":134},
+   {"n":"4","head":"No drinking on weeknights","sub":"Your sleep and your mornings come back within a week.","img":63}]},
+ {"kind":"duo","head":"Protect your head","items":[
+   {"n":"5","head":"Read before your phone","sub":"10 pages first. The feed can wait.","img":93},
+   {"n":"6","head":"Same bedtime, even Saturday","sub":"Your body hates jet lag at home.","img":41}]},
+ {"kind":"statement","pre":"The truth is less glamorous:","text":"Small choices, *compounded over decades.*","size":76},
+ {"kind":"end","head":"Pick *one* for this week","sub":"Your 56-year-old self gets built today.","img":95,"size":82}
+]

@@ -1,0 +1,11 @@
+[
+ {"kind":"cover","kicker":"THEY LOOK THE SAME UNTIL IT COSTS SOMETHING","title":"Nice guy vs *good man*","img":[89,33],"size":92},
+ {"kind":"split","head":"The waiter brings the wrong order","ltag":"NICE GUY","rtag":"GOOD MAN","l":[159,"Eats it and tips 20% anyway"],"r":[26,"\"I ordered the steak. Can you swap it?\""]},
+ {"kind":"split","head":"A friend asks for help moving","ltag":"NICE GUY","rtag":"GOOD MAN","l":[139,"Says yes, then complains all day"],"r":[91,"Shows up at 8AM, or says no upfront"]},
+ {"kind":"split","head":"Someone talks down to his mom","ltag":"NICE GUY","rtag":"GOOD MAN","l":[123,"Laughs awkwardly to keep the peace"],"r":[176,"\"Don't talk to her like that.\""]},
+ {"kind":"split","head":"His boss adds a weekend shift","ltag":"NICE GUY","rtag":"GOOD MAN","l":[162,"\"No problem!\" Then resents him for a month"],"r":[164,"\"I can do Saturday. Sunday I'm out.\""]},
+ {"kind":"split","head":"She asks where to eat","ltag":"NICE GUY","rtag":"GOOD MAN","l":[24,"\"I don't mind, wherever you want\""],"r":[85,"\"There's a Thai place I like. 7PM?\""]},
+ {"kind":"statement","pre":"The difference:","text":"A nice guy chases approval. A good man *earns trust.*","size":72},
+ {"kind":"grid","head":"What a good man does","cells":[[134,"Says no without a speech"],[168,"Keeps his word when it costs"],[63,"Stays calm in conflict"],[155,"Shows up for his friends"]]},
+ {"kind":"end","head":"Be *good*, not just nice","sub":"Send this to the guy who apologizes to waiters.","img":70,"size":84}
+]

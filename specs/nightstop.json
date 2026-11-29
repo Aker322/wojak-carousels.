@@ -1,0 +1,10 @@
+[
+ {"kind":"cover","kicker":"MY SLEEP GOT FIXED WITHOUT PILLS","title":"5 things I *stopped doing* at night","img":[139,63],"size":86},
+ {"kind":"single","label":"STOPPED 1","head":"Charging my phone by the bed","img":3,"stamp":"STOP","sub":"Real alarm clock. The phone lives across the room.","size":60},
+ {"kind":"single","label":"STOPPED 2","head":"Scrolling until my eyes hurt","img":154,"stamp":"STOP","sub":"Last 30 minutes: talk, read or stretch.","size":62},
+ {"kind":"single","label":"STOPPED 3","head":"Eating after 8PM","img":119,"sub":"A full stomach keeps your heart rate up half the night.","size":66},
+ {"kind":"single","label":"STOPPED 4","head":"A nightcap to fall asleep","img":118,"sub":"Alcohol knocks you out, then wrecks the second half of the night.","size":62},
+ {"kind":"single","label":"STOPPED 5","head":"\"Just one more episode\"","img":138,"stamp":"STOP","sub":"Autoplay off. The episode ends, so can the night.","size":62},
+ {"kind":"split","head":"What changed","ltag":"BEFORE","rtag":"NOW","l":[37,"Up at 2AM, tired at 2PM"],"r":[95,"Asleep by 10:30, up before the alarm"]},
+ {"kind":"end","head":"Try it for *7 nights*","sub":"Start with the phone. It's the hardest one.","img":132,"size":84}
+]
