@@ -128,3 +128,7 @@ Never repeat an exact topic below. Similar themes with a new angle are fine.
 - 8 ways to be disgustingly manly, none in the gym (something above you, same voice for everyone, give away what you could sell, be terrible at something, carry more, be the one who drives, "I'll handle it", keep your word when expensive) (2026-11-29 12:00 carousel)
 - 33 days left in 2026, win them anyway (January guy vs December guy; rate 5 areas, pick 2 biggest payoff, yes/no goal by Dec 31, plan for holiday obstacles) (2026-11-29 17:00 Reel)
 - The 3-day rule for overthinking (stakes too big, 3-year plan = wait for Monday, go all in for 3 days then 3 more; chop wood, carry water) (2026-11-29 22:00 Reel)
+- Rebuilding your life at 27-31 (ghost phase 90 days, fix sleep first, lift 3x/week, track every dollar 30 days, drop the friend who drags you back; early for the version that lasts) (2026-12-03 07:00 Reel)
+- Nice guy vs good man (wrong order, helping a friend move, someone disrespects mom, weekend shift, where to eat; approval vs trust) (2026-12-03 12:00 carousel)
+- 56 and in the best shape of his life (walk 20+ miles/week, carry heavy things, protein every meal, no weeknight drinking, read before phone, same bedtime Saturday) (2026-12-03 17:00 Reel)
+- 5 things I stopped doing at night (phone by the bed, scrolling, eating after 8PM, nightcap, one more episode; asleep by 10:30) (2026-12-03 22:00 Reel)
