@@ -1,0 +1,52 @@
+[
+ {
+  "kind": "cover",
+  "kicker": "OLD SCHOOL MANNERS",
+  "title": "4 gentleman rules *that never go out of style*",
+  "img": "img/g0.webp",
+  "size": 100,
+  "nudge": -260
+ },
+ {
+  "kind": "rule",
+  "label": "RULE I",
+  "head": "Stand up when she *arrives at the table*",
+  "sub": "Half a second of effort. It says more than a 10-minute speech.",
+  "img": "img/g1.webp",
+  "nudge": -60
+ },
+ {
+  "kind": "rule",
+  "label": "RULE II",
+  "head": "Pay the bill *before it reaches the table*",
+  "sub": "Hand your card to the waiter on the way back from the restroom. No fighting over the check.",
+  "img": "img/g2.webp",
+  "crop_top": 170
+ },
+ {
+  "kind": "rule",
+  "label": "RULE III",
+  "head": "Polish *your own shoes*",
+  "sub": "Ten minutes every Sunday night. Scuffed shoes ruin a $500 suit.",
+  "img": "img/g3.webp",
+  "nudge": -130
+ },
+ {
+  "kind": "rule",
+  "label": "RULE IV",
+  "head": "Never raise your voice *in public*",
+  "sub": "The loudest man in the room is never the one in control.",
+  "img": "img/g4.webp"
+ },
+ {
+  "kind": "statement",
+  "pre": "Remember this:",
+  "text": "Being a gentleman isn't a costume. *It's how you act when nobody's keeping score.*",
+  "size": 76
+ },
+ {
+  "kind": "end",
+  "head": "Be the man *they remember*",
+  "size": 92
+ }
+]
