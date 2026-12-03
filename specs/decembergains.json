@@ -1,0 +1,10 @@
+[
+ {"kind":"cover","kicker":"PARTIES, BUFFETS, 4 WEEKS OF \"I'LL START IN JANUARY\"","title":"Don't let December *erase your year*","img":[12,134],"size":80},
+ {"kind":"single","label":"RULE 1","head":"Train the morning of the party","img":132,"fix":true,"badge":"LOCK IT IN","sub":"Nobody cancels a 7AM workout for a 7PM dinner.","size":62},
+ {"kind":"single","label":"RULE 2","head":"Eat protein before you leave","img":91,"fix":true,"badge":"PRE-GAME","sub":"Chicken or eggs at home. You won't graze the chip table hungry.","size":62},
+ {"kind":"single","label":"RULE 3","head":"Pick 2 treats, not all of them","img":87,"fix":true,"badge":"CHOOSE","sub":"Your aunt's cake, yes. Gas station cookies, no.","size":62},
+ {"kind":"single","label":"RULE 4","head":"Walk 20 minutes after the big meal","img":156,"fix":true,"badge":"MOVE","sub":"Take your dad, your cousin, the dog. Best talks happen there.","size":56},
+ {"kind":"single","label":"RULE 5","head":"Back on schedule the next morning","img":95,"fix":true,"badge":"RESET","sub":"One big dinner never ruined anyone. A lost week does.","size":58},
+ {"kind":"statement","pre":"January guys start over.","text":"December guys *start ahead.*","size":80},
+ {"kind":"end","head":"Win the *holidays*","img":79,"size":88}
+]

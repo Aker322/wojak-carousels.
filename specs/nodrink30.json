@@ -1,0 +1,10 @@
+[
+ {"kind":"cover","kicker":"NO BEER, NO WINE, NO \"JUST ONE\"","title":"30 days without alcohol: *what changes*","img":[57,95],"size":80},
+ {"kind":"single","label":"DAY 3","level":[1,5],"head":"Sleep gets deeper","img":63,"sub":"You wake up before the alarm instead of hitting snooze twice.","size":66},
+ {"kind":"single","label":"WEEK 1","level":[2,5],"head":"Saturday morning comes back","img":156,"sub":"No headache, no wasted half day on the couch.","size":62},
+ {"kind":"single","label":"WEEK 2","level":[3,5],"head":"Face looks less puffy","img":176,"sub":"Less bloating, clearer eyes. People ask what you changed.","size":62},
+ {"kind":"single","label":"WEEK 3","level":[4,5],"head":"The bar tab stays in your account","img":125,"sub":"$40 a weekend is $160 a month you get to keep.","size":56},
+ {"kind":"single","label":"DAY 30","level":[5,5],"head":"Lifts go up, waist goes down","img":134,"sub":"Recovery works when your body isn't busy cleaning up Friday.","size":58},
+ {"kind":"statement","pre":"Here's the thing:","text":"You don't need to quit forever. *Just find out* who you are without it.","size":68},
+ {"kind":"end","head":"Day 1 is *tonight*","img":70,"size":84}
+]

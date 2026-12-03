@@ -1,0 +1,10 @@
+[
+ {"kind":"cover","kicker":"YOUR BOSS NOTICES EVERY ONE","title":"Stop saying these *at work*","img":[162,164],"size":92},
+ {"kind":"split","head":"Asking for help","ltag":"SAYS","rtag":"SAY THIS","l":[139,"\"Sorry to bother you...\""],"r":[33,"\"Got 2 minutes for a quick question?\""]},
+ {"kind":"split","head":"Giving your opinion","ltag":"SAYS","rtag":"SAY THIS","l":[24,"\"I think maybe we could...\""],"r":[26,"\"I recommend we...\""]},
+ {"kind":"split","head":"After explaining something","ltag":"SAYS","rtag":"SAY THIS","l":[159,"\"Does that make sense?\""],"r":[176,"\"What questions do you have?\""]},
+ {"kind":"split","head":"Chasing a reply","ltag":"SAYS","rtag":"SAY THIS","l":[89,"\"Just checking in!\""],"r":[85,"\"I need the numbers by Friday 3PM.\""]},
+ {"kind":"split","head":"Taking on a task","ltag":"SAYS","rtag":"SAY THIS","l":[123,"\"I'll try.\""],"r":[134,"\"Done by Thursday.\""]},
+ {"kind":"statement","pre":"Same skills, same job.","text":"The guy who sounds sure *gets the promotion.*","size":74},
+ {"kind":"end","head":"Delete *one* phrase this week","img":70,"size":80}
+]

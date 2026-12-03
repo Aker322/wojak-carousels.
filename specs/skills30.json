@@ -1,0 +1,15 @@
+[
+ {"kind":"cover","kicker":"30 DAYS TO LEARN, USEFUL FOR 50 YEARS","title":"7 skills every man should *learn once*","img":[159,93],"size":80},
+ {"kind":"duo","head":"For your career","items":[
+   {"n":"1","head":"Touch type 70 WPM","sub":"15 minutes a day on a typing site. Saves you hours every week.","img":154},
+   {"n":"2","head":"Ask for a better price","sub":"\"Is that your best price?\" Then stay quiet for 5 seconds.","img":125}]},
+ {"kind":"duo","head":"For emergencies","items":[
+   {"n":"3","head":"CPR and first aid","sub":"One Saturday course. You'll never regret it.","img":168},
+   {"n":"4","head":"Swim 400 meters","sub":"Without stopping. Most adults can't, and never test it.","img":132}]},
+ {"kind":"duo","head":"For real life","items":[
+   {"n":"5","head":"Drive a manual car","sub":"Borrow one, find an empty lot, give it two weekends.","img":7},
+   {"n":"6","head":"File your own taxes once","sub":"Even if you pay someone later, know what's on the form.","img":71}]},
+ {"kind":"single","label":"SKILL 7","head":"Remember every name","img":26,"sub":"Repeat it back right away, then use it once before you leave.","size":62},
+ {"kind":"statement","pre":"The math:","text":"30 days of practice. *50 years* of using it.","size":76},
+ {"kind":"end","head":"Pick *one* and start Monday","sub":"Send this to the guy who still types with two fingers.","img":95,"size":76}
+]
